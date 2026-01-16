@@ -1,0 +1,34 @@
+{
+  "category": "Selecting a System",
+  "featured": [
+    "article-3.html",
+    "article-1.html"
+  ],
+  "articles": [
+    {
+      "title": "Quarterly Outlook",
+      "file": "article-3.html",
+      "date": "2026-01-15"
+    },
+    {
+      "title": "Launch Announcement",
+      "file": "article-1.html",
+      "date": "2026-01-10"
+    },
+    {
+      "title": "Platform Improvements",
+      "file": "article-4.html",
+      "date": "2026-01-08"
+    },
+    {
+      "title": "Update Notes",
+      "file": "article-2.html",
+      "date": "2026-01-05"
+    },
+    {
+      "title": "Maintenance Summary",
+      "file": "article-5.html",
+      "date": "2026-01-02"
+    }
+  ]
+}

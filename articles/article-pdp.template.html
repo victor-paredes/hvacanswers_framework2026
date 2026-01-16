@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" itemscope itemtype="https://schema.org/Article">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="{{ogImage}}">
+<meta property="og:image:alt" content="{{ogImageAlt}}">
+<meta property="og:site_name" content="hvacanswers.com">
+<meta property="og:locale" content="en_US">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#00a300">
+<meta name="theme-color" content="#ffffff">
+
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="/css/main.css">
+</head>
+
+<body data-spy="scroll"
+      data-target="#jumpMenuSide"
+      data-offset="220"
+      class="p-relative">
+
+<!-- HEADER / NAV (injected by main.js) -->
+<div id="p-site-header"></div>
+<div id="p-main-menu"></div>
+
+<!-- HERO (unchanged from category layout) -->
+<div class="container-fluid bg-darkteal pb-5">
+  <div class="container">
+    <div class="row">
+      <div class="category-header-content col-12 col-lg-7 mt-6">
+        <p class="text-lightgray lead-bold">{{categoryLabel}}</p>
+        <h1 class="text-light mt-4 mb-5">
+          <strong>{{title}}</strong>
+          <!-- <small class="article-date">{{date | "%B %d, %Y"}}</small> -->
+        </h1>
+        <p class="body-copy text-white">
+          {{excerpt}}
+        </p>
+      </div>
+
+      <div class="col-12 col-lg-5 p-0 {{heroImageClass}}">
+        <img
+          src="{{heroImage}}"
+          alt="{{heroImageAlt}}"
+          class="mt-6 mb-n6 img-fluid-lg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div id="article_pdp_wrapper" class="container-fluid bg-white">
+  <div class="container my-5">
+    <div class="row">
+
+      <!-- MAIN ARTICLE COLUMN -->
+      <div class="col-12 col-lg-9 order-2 order-lg-1">
+
+        <!-- STABLE ARTICLE CONTENT CONTRACT -->
+        <article>
+          
+
+          {{articleContent}}
+        </article>
+
+        <small class="d-block mt-7">
+          <strong>Disclaimer</strong>:
+          The advice offered here is intended as a basic guide only and not to be
+          used as, or substituted for, professional tax preparation advice.
+          Consult a certified tax professional or CPA as appropriate.
+        </small>
+      </div>
+
+      <!-- JUMP MENU / SIDEBAR -->
+      <div class="col-12 col-lg-3 order-1 order-lg-2">
+        <div id="jumpMenuSide"
+             class="pdp-jumpmenu list-group list-group-flush sticky-top">
+              <span class="d-block"><a class="btn btn-outline-success btn-rounded mb-3 mt-4" role="button" href="/rebate-center.html">Rebate center</a></span>
+              <span class="d-block"><a class="btn btn-outline-success btn-rounded mb-3 link-find-a-pro" role="button" href="/find-a-pro.html">Find a pro</a></span>
+
+          <!-- MUST REMAIN LAST -->
+          <a class="jumplink-item text-dark" href="#">
+            Top ↑
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div id="p-footer-buttons"></div>
+<div id="p-site-footer"></div>
+
+<!-- SCRIPTS -->
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/main.js"></script>
+
+</body>
+</html>

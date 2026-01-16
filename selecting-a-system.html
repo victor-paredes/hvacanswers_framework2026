@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" itemscope itemtype="https://schema.org/Article">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<meta name="description" content="The Inflation Reduction Act (IRA) consists of many different tax incentives and rebates for homeowners and contractors.">
+
+<meta name="twitter:card" content="summary" />
+<meta property="og:url" content="https://hvacanswers.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HVAC Answers">
+<meta property="og:image" content="https://hvacanswers.com/img/hvac-answers-incentives-ira-overview-mobile.jpg">
+<meta property="og:image:alt" content="Got questions about HVAC upgrades? You could be saving money with your HVAC system purchases.">
+<meta property="og:description" content="Got questions about HVAC upgrades? You could be saving money with your HVAC system purchases.">
+<meta property="og:site_name" content="hvacanswers.com">
+<meta property="og:locale" content="en_US">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#00a300">
+<meta name="msapplication-config" content="browserconfig.xml" />
+<meta name="msapplication-TileColor" content="#00a300">
+<meta name="theme-color" content="#ffffff">
+
+<title>Financing, Rebates and Tax Incentives | HVAC Answers</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" crossorigin="anonymous">
+<link rel="stylesheet" href="css/main.css">
+</head>
+
+<body data-spy="scroll" data-target="#jumpMenuSide" data-offset="220" class="p-relative">
+
+
+  
+<!-- HEADER / NAV -->
+<div id="p-site-header"></div>
+<div id="p-main-menu"></div>
+
+
+
+
+<!-- HERO -->
+<div class="container-fluid bg-darkblue pb-5" id="mainNavContainerFluid">
+  <div class="container">
+    <div class="row">
+      <div class="category-header-content col-12 col-lg-7 mt-6">
+        <p class="text-lightgray lead-bold">ARTICLES ABOUT</p>
+
+        <h1 class="text-light mt-4 mb-5">
+          <strong id="categoryTitle"></strong> <!-- dynamically geneated -->
+        </h1>
+
+        <p class="body-copy text-white" id="categoryDescription">
+          Lorem ipsum...
+        </p>
+      </div>
+
+      <div class="col-12 col-lg-5 p-0">
+        <picture class="slide-in-up">
+          <source media="(max-width: 991px)" srcset="img/SelectingASystemImage_sq.png" />
+          <source media="(min-width: 992px)" srcset="img/SelectingASystemImage_sq.png" />
+          <img
+            src="img/SelectingASystemImage_sq.png"
+            alt="Woman adjusting thermostat"
+            class="mt-6 mb-n6 img-fluid-lg"
+          />
+        </picture>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="articles-page-wrapper">
+  <div id="featured-articles-background" class="bg-lightgray"></div>
+
+  <div class="container position-relative">
+    <div class="row">
+
+      <!-- MAIN COLUMN -->
+      <div class="articlelisting_spacing col-12 col-lg-9 order-2 order-lg-1">
+
+        <!-- FRAMEWORK ANCHOR -->
+        <!-- <div id="articles-root" data-articles-category="selecting-a-system"></div> -->
+        <div id="articles-root" data-articles-category="financing-rebates-incentives"></div>
+
+        <div id="articles-featured"></div>
+        <div id="articles-list"></div>
+
+        <small class="d-block mt-7">
+          <strong>Disclaimer</strong>:
+          The advice offered here is intended as a basic guide only and not to be
+          used as, or substituted for, professional tax preparation advice.
+          Consult a certified tax professional or CPA as appropriate.
+        </small>
+      </div>
+
+      <!-- JUMP MENU -->
+      <div class="col-12 col-lg-3 order-1 order-lg-2">
+        <div id="jumpMenuSentinel"></div>
+        <div id="jumpMenuSide" class="articlelisting_spacing list-group list-group-flush sticky-top">
+          <strong>Jump to</strong>
+          <a class="jumplink-item text-dark" href="#">Top ↑</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div id="p-footer-buttons"></div>
+<div id="p-site-footer"></div>
+
+<!-- SCRIPTS -->
+<script src="/js/articles_framework.js"></script>
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/main.js"></script>
+
+<!-- CATEGORY TEXT HYDRATION (SAFE) -->
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  const root = document.getElementById('articles-root');
+  if (!root) return;
+
+  const category = root.dataset.articlesCategory;
+  if (!category) return;
+
+  const titleEl = document.getElementById('categoryTitle');
+  const descEl = document.getElementById('categoryDescription');
+
+  const res = await fetch(`/articles/${category}/index.json`);
+  if (!res.ok) return;
+
+  const index = await res.json();
+
+  if (titleEl && index.category) {
+    titleEl.textContent = index.category;
+  }
+
+  if (descEl && index.description) {
+    descEl.textContent = index.description;
+  }
+});
+</script>
+
+</body>
+</html>

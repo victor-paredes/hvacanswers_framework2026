@@ -1,0 +1,107 @@
+{
+  "category": "Financing, Rebates and Incentives",
+
+  "featured": [
+    "residential-energy-property-credit-25d.html",
+    "quarterly-outlook.html"
+  ],
+
+  "articles": [
+    {
+      "title": "1",
+      "file": "residential-energy-property-credit-25d.html",
+      "image": "1",
+      "imageAlt": "1",
+      "date": "1",
+
+      "ctas": [
+        {
+          "label": "Read more",
+          "url": "/articles/financing-rebates-incentives/residential-energy-property-credit-25d.html"
+        },
+        {
+          "label": "Rebates and offers",
+          "url": "/rebate-center.html",
+          "classes": "link"
+        },
+        {
+          "label": "Find a pro",
+          "url": "/find-a-pro.html",
+          "classes": "link"
+        }
+      ]
+    },
+    {
+      "title": "Quarterly Outlook",
+      "file": "quarterly-outlook.html",
+      "image": "/img/hvac-answers-incentives-25d-mobile.jpg",
+      "imageAlt": "Residential Energy Property Credit overview",
+
+      "ctas": [
+        {
+          "label": "Read more",
+          "url": "/articles/financing-rebates-incentives/quarterly-outlook.html"
+        },
+        {
+          "label": "Rebates and offers",
+          "url": "/rebate-center.html",
+          "classes": "link"
+        },
+        {
+          "label": "Find a pro",
+          "url": "/find-a-pro.html",
+          "classes": "link"
+        }
+      ]
+    },
+    {
+      "title": "Launch Announcement",
+      "file": "article-1.html",
+      "ctas": [
+        {
+          "label": "Rebates and offers",
+          "url": "#",
+          "classes": "link"
+        },
+        {
+          "label": "Find a pro",
+          "url": "#",
+          "classes": "link"
+        }
+      ]
+    },
+  
+    {
+      "title": "Update Notes",
+      "file": "article-2.html",
+      "ctas": [
+        {
+          "label": "Rebates and offers",
+          "url": "#",
+          "classes": "link"
+        },
+        {
+          "label": "Find a pro",
+          "url": "#",
+          "classes": "link"
+        }
+      ]
+    },
+    {
+      "title": "Maintenance Summary",
+      "file": "article-5.html",
+      "ctas": [
+        {
+          "label": "Rebates and offers",
+          "url": "#",
+          "classes": "link"
+        },
+        {
+          "label": "Find a pro",
+          "url": "#",
+          "classes": "link"
+        }
+      ]
+    }
+  ]
+}
